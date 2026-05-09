@@ -143,7 +143,7 @@ namespace Task2
                         }
                         break;
 
-                    case 'f':
+                    case 'F':
 
                         if (number.Count == 0)
                         {
@@ -174,8 +174,6 @@ namespace Task2
                                 Console.WriteLine("Number not found");
                             }
                         }
-
-
                         break;
 
                     case 'C':
@@ -215,8 +213,6 @@ namespace Task2
 
 
             } while (choice != 'Q');
-
-            //Console.WriteLine(number.Count);
 
         }
     }
