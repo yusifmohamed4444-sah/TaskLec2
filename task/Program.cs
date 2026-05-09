@@ -1,4 +1,4 @@
-﻿using System.Threading.Channels;
+using System.Threading.Channels;
 
 namespace Task2
 {
@@ -20,6 +20,7 @@ namespace Task2
                 Console.WriteLine("L - Largest number");
                 Console.WriteLine("F - Find number");
                 Console.WriteLine("C - Clear list");
+                Console.WriteLine("D - Delete number");
                 Console.WriteLine("R - Random number");
                 Console.WriteLine("Q - Quit");
 
@@ -184,6 +185,42 @@ namespace Task2
                         }
 
                         Console.WriteLine("List cleared");
+
+                        break;
+
+                    case 'D':
+
+                        if (number.Count == 0)
+                        {
+                            Console.WriteLine("The list is empty");
+                        }
+                        else
+                        {
+                            Console.Write("Enter number to delete: ");
+
+                            int deleteNum = Convert.ToInt32(Console.ReadLine());
+
+                            bool found = false;
+
+                            for (int i = 0; i < number.Count; i++)
+                            {
+                                if (number[i] == deleteNum)
+                                {
+                                    number.RemoveAt(i);
+
+                                    Console.WriteLine($"{deleteNum} deleted");
+
+                                    found = true;
+
+                                    break;
+                                }
+                            }
+
+                            if (!found)
+                            {
+                                Console.WriteLine("Number not found");
+                            }
+                        }
 
                         break;
 
